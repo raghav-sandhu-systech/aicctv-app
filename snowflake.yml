@@ -1,0 +1,16 @@
+definition_version: 2
+
+entities:
+  corevision_streamlit:
+    type: streamlit
+    identifier: corevision_analytics
+    main_file: streamlit_app.py
+    runtime_name: SYSTEM$ST_CONTAINER_RUNTIME_PY3_11
+    query_warehouse: YOUR_QUERY_WAREHOUSE
+    compute_pool: YOUR_COMPUTE_POOL
+    artifacts:
+      - streamlit_app.py
+      - requirements.txt
+      - .streamlit/config.toml
+      - app
+      - models

@@ -1,0 +1,15 @@
+command:
+  - streamlit
+  - run
+  - streamlit_app.py
+env:
+  - name: APP_DATA_DIR
+    value: /tmp/aicctv-data
+  - name: YOLO_MODEL
+    value: models/yolo26n.onnx
+  - name: CORTEX_MODEL
+    value: mistral-large2
+  - name: SNOWFLAKE_STAGE
+    value: "@YOUR_DB.YOUR_SCHEMA.YOUR_STAGE"
+  - name: SNOWFLAKE_VIDEO_STAGE_PATH
+    value: uploads
